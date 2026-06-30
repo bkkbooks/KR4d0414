@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0414/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部四
+  hash: sha256:feea65c2c5f7b24c3923896ddfefeaca5f2adb12a64602844adb735e91a1782a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0414_WYG_000-1a, image: WYG1189/WYG1189-0783a.png}
+body:
+  text: 仁山集别集類三提要臣等謹按仁山集六巻宋金履祥撰履祥有尚書表注己著錄履祥受學于王柏柏受學于何基基受學于黄幹號為得朱子之傳其詩乃彷彿擊壤集不及朱子逺甚王士禎居易錄極稱其箕子操一篇然亦不工夫邵子以詩為寄非以詩立制履祥乃執為定法選濂洛風雅一編欲挽千古詩人歸此一轍所謂華之學王皆在形骸之外去之愈逺所作均不入格固其所矣至其雜文如百里千乘説深衣小傳中國山水總説次農説諸篇則具有根柢其餘亦醇潔有法不失為儒者之言蓋履祥于經史之學研究頗深故其言有物終與空談性命者異也乾隆四十三年五月總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:1cccecbe91938d311e31c71696d228c33f43cdbf41c4aef6686f197866f9184d
+metadata:
+  title: 仁山文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:08:09.741932'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4d0414/KR4d0414_000.txt
+hash: sha256:4ee11a2c813d8d92111f4c99b9e23a9ab6f737b831f09d28e806b0073d9a4847
